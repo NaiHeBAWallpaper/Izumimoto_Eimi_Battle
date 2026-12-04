@@ -1,3 +1,5 @@
+![Izumimoto Eimi (Battle) wallpaper preview](assets/loading.jpg)
+
 # Izumimoto Eimi (Battle)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
